@@ -8,13 +8,17 @@ cask "ccsessions" do
   homepage "https://github.com/ppggff/ccsessions"
 
   auto_updates true
-  depends_on macos: ">= :monterey"
+  depends_on formula: ["ripgrep", "zstd"]
+  depends_on macos: :monterey
 
   app "ccsessions.app"
 
   # The app is signed ad hoc, not with an Apple Developer ID: without the
   # quarantine Homebrew sets on downloads, Gatekeeper lets it open.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/ccsessions.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/ccsessions.app"],
+        writable_paths: ["ccsessions.app"],
+        writable_base:  :appdir
   end
 end
