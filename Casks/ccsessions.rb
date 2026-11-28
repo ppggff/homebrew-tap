@@ -1,6 +1,6 @@
 cask "ccsessions" do
   version "0.3.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "4b16f50f672a68cdabac0a05afaae12dd7e2703665fdf73b100eefd35d811fad"
 
   url "https://github.com/ppggff/ccsessions/releases/download/v#{version}/ccsessions-#{version}.dmg"
   name "ccsessions"
