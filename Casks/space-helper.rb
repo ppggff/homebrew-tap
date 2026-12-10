@@ -1,6 +1,6 @@
 cask "space-helper" do
-  version "0.1.1"
-  sha256 "06a8fb791a5bc858a9c6a1b1bc9e9702ad6e75a4ac84474725023f2c6950d3cc"
+  version "0.1.2"
+  sha256 "a658292bc6baaf213ea4feb1a425c52bb7e694d8740f3e508c031a08e907d559"
 
   url "https://github.com/ppggff/space_helper/releases/download/v#{version}/space-helper-#{version}-darwin-arm64.zip"
   name "Space Helper"
