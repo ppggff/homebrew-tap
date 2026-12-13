@@ -1,6 +1,6 @@
 cask "xggit" do
-  version "0.1.8"
-  sha256 "8811bc366163a1a8fae7bd08fed542f112a58d3330b4a486eb1947aabdf793ec"
+  version "0.1.9"
+  sha256 "b9bf055309c4264b2392b8d87cac680037f359b41497a1306fc7ad27b7cab49d"
 
   url "https://github.com/ppggff/xggit/releases/download/v#{version}/xggit-#{version}-darwin-arm64.zip"
   name "xggit"
